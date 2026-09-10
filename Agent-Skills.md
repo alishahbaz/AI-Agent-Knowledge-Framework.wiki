@@ -1,6 +1,3 @@
-
----
-
 ### 4. `Agent-Skills`
 
 ```markdown
