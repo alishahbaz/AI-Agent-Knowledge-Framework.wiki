@@ -1,6 +1,3 @@
-### 4. `Agent-Skills`
-
-```markdown
 ## 🛠️ Agent Skills
 
 An **Agent Skill** is a predefined set of instructions (and sometimes code) that tells an agent *how* to perform a specific task.
