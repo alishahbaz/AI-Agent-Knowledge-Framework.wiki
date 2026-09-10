@@ -1,3 +1,7 @@
+
+[🏠 Home](Home) | [🛠️ Skills](Agent-Skills) | [🔌 MCP](Model-Context-Protocol-MCP) | [📚 RAG](Retrieval-Augmented-Generation-RAG) | [🧠 Memory](Agent-Memory) | [🛡️ Security](Security-Implementation) | [📊 Summary](Comparison-Summary)
+
+
 ## Overview: Beyond Training Data
 
 AI Agents are limited by their training data. To solve real-world problems—like a **500 Internal Server Error** on a production web app—they need specific, real-time, and proprietary knowledge.
