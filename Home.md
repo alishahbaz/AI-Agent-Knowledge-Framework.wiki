@@ -25,6 +25,21 @@ Instead of "throwing context into the fire," we use four distinct methods to pro
 ### 🚀 Get Started
 Choose a module from the header to learn how to implement each method and how to secure them.
 
+## 🗺️ Navigation Map
+
+Select a module below to dive deep into the implementation details:
+
+| Module | Focus | Best For... | Link |
+| :--- | :--- | :--- | :--- |
+| **🛠️ Agent Skills** | **Procedures** | Repeatable steps & human-defined judgment. | [Go to Skills](https://github.com/alishahbaz/AI-Agent-Knowledge-Framework/wiki/Agent-Skills) |
+| **🔌 MCP** | **Connectivity** | Real-time access to external tools and APIs. | [Go to MCP](https://github.com/alishahbaz/AI-Agent-Knowledge-Framework/wiki/Model-Context-Protocol-MCP) |
+| **📚 RAG** | **Documentation** | Searching through vast libraries of static manuals. | [Go to RAG](https://github.com/alishahbaz/AI-Agent-Knowledge-Framework/wiki/Retrieval-Augmented-Generation-RAG) |
+| **🧠 Agent Memory** | **Experience** | Recalling how previous similar issues were solved. | [Go to Memory ](https://github.com/alishahbaz/AI-Agent-Knowledge-Framework/wiki/Agent-Memory) |
+| **🛡️ Security** | **Governance** | Preventing prompt injection and data leakage. | [Go to Security](https://github.com/alishahbaz/AI-Agent-Knowledge-Framework/wiki/Security-Implementation) |
+| **📊 Summary** | **Comparison** | Quick-reference guide on when to use what. | [Go to Summary ](https://github.com/alishahbaz/AI-Agent-Knowledge-Framework/wiki/Comparison-Summary) |
+
+
+
 ```mermaid
 graph TD
     A[User Problem: 500 Error] --> B{Agent Needs...}
