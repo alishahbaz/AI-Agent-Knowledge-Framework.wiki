@@ -1,3 +1,7 @@
+---
+[🏠 Home](Home) | [🛠️ Skills](Agent-Skills) | [🔌 MCP](Model-Context-Protocol-MCP) | [📚 RAG](Retrieval-Augmented-Generation-RAG) | [🧠 Memory](Agent-Memory) | [🛡️ Security](Security-Implementation) | [📊 Summary](Comparison-Summary)
+---
+
 ## 🧠 Agent Memory
 
 **Memory** is different from RAG. While RAG is knowledge provided by *humans*, Memory is knowledge acquired by the *agent* through experience.
