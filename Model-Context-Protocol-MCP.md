@@ -1,3 +1,6 @@
+[🏠 Home](Home) | [🛠️ Skills](Agent-Skills) | [🔌 MCP](Model-Context-Protocol-MCP) | [📚 RAG](Retrieval-Augmented-Generation-RAG) | [🧠 Memory](Agent-Memory) | [🛡️ Security](Security-Implementation) | [📊 Summary](Comparison-Summary)
+
+
 ## 🔌 Model Context Protocol (MCP)
 
 While a Skill tells the agent *what* to do, **MCP** gives the agent the *ability* to actually do it by connecting it to the outside world.
